@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Calculator</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="calculator">
+    <div class="display" id="display" role="status">0</div>
+    <div class="keys" id="keys">
+      <button data-key="C">C</button>
+      <button data-key="Backspace" aria-label="Backspace">⌫</button>
+      <button data-key="%">%</button>
+      <button data-key="/" class="operator" aria-label="Divide">÷</button>
+
+      <button data-key="7">7</button>
+      <button data-key="8">8</button>
+      <button data-key="9">9</button>
+      <button data-key="*" class="operator" aria-label="Multiply">×</button>
+
+      <button data-key="4">4</button>
+      <button data-key="5">5</button>
+      <button data-key="6">6</button>
+      <button data-key="-" class="operator" aria-label="Subtract">−</button>
+
+      <button data-key="1">1</button>
+      <button data-key="2">2</button>
+      <button data-key="3">3</button>
+      <button data-key="+" class="operator" aria-label="Add">+</button>
+
+      <button data-key="0" class="wide">0</button>
+      <button data-key=".">.</button>
+      <button data-key="=" class="equals">=</button>
+    </div>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
